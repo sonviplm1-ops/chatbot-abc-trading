@@ -86,7 +86,7 @@ chatbot-abc-trading/
 - Phân tích sentiment khách hàng
 
 ## 📝 Tác giả
-Bài tập thực hành - Khoa Công nghệ thông tin
+Sown duong th3013
 Định hướng khởi nghiệp - Tin 2 CN
 
 ---
